@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Zadatak 1</title>
+</head>
+<body>
+    <script>
+        function ProvjeraBrojaLjudiNaLabVjezbi(vrijednost, granica, gornja_granica) {
+            //koristi asistent da provjeri koliko je ljudi na labu. Vrijednost je broj ljudi na labu, granica je 15 ljudi, gornja_granica je 20 sad po novoj normi ako je preko 20 mora hitna provjera i poredjenje sa spiskom.
+
+            if (vrijednost >= granica && vrijednost < gornja_granica) return "Za provjeru";
+            if (vrijednost >= gornja_granica) return "Hitna provjera";
+
+            return "Prihvatljivo";
+        }
+
+        let unos = prompt("Unesite broj ljudi na labu:");
+
+        if (unos === null) {
+            alert("Unos je otkazan.");
+        } else if (unos.trim() === "") {
+            alert("Greška: unos je prazan.");
+        } else if (isNaN(Number(unos))) {
+            alert("Greška: unos nije broj.");
+        } else if (Number(unos) < 0) {
+            alert("Greška: broj ne može biti negativan.");
+        } else if (!Number.isInteger(Number(unos))) {
+            alert("Greška: broj ljudi mora biti cijeli broj.");
+        } else {
+            alert(ProvjeraBrojaLjudiNaLabVjezbi(Number(unos), 15, 20));
+        }
+    </script>
+
+</body>
+</html>
+

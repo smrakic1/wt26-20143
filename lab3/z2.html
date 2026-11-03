@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Zadatak 2</title>
+</head>
+<body>
+    <script>
+
+function generisiPlan(n, k) {
+  let plan = [];
+
+  for (let i = 1; i <= n; i++) {
+    plan+=("Ponavljanje " + i);
+
+    if (i % k == 0 && i !== n) {
+      plan+=("--- Pauza ---");
+    }
+  }
+
+  return plan;
+}
+
+
+let nUnos = prompt("Unesite ukupan broj ponavljanja (n):");
+let kUnos = prompt("Poslije koliko ponavljanja ide pauza (k):");
+
+if (nUnos<0 || kUnos<0) {
+  alert("Greška: n i k moraju biti pozitivni cijeli brojevi.");
+} else {
+  let plan = generisiPlan(Number(nUnos), Number(kUnos));
+  alert(plan+=("\n"));
+}
+
+</body>
+</html>
