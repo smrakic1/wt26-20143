@@ -1,0 +1,64 @@
+﻿
+body {
+    font-family: Arial, sans-serif;
+    max-width: 520px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+#sazetak {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: .6rem .8rem;
+    margin-bottom: .5rem;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #fff;
+}
+
+    li .tekst {
+        flex: 1;
+    }
+
+    li .status {
+        font-size: .85rem;
+        color: #a33;
+    }
+
+    li.zavrseno {
+        background: #ff006e;
+        border-color: #b12458;
+    }
+
+        li.zavrseno .tekst {
+            text-decoration: line-through;
+            color: #666;
+        }
+
+        li.zavrseno .status {
+            color: #2a7a3b;
+        }
+
+button {
+    cursor: pointer;
+    padding: .3rem .6rem;
+}
+
+#reset {
+    margin-top: .5rem;
+    padding: .5rem 1rem;
+}
+

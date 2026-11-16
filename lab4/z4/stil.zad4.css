@@ -1,0 +1,29 @@
+﻿body {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    margin: 20px;
+}
+
+.cvor {
+    margin: 8px 0;
+}
+
+.naslov {
+    cursor: pointer;
+    user-select: none;
+}
+
+.znak {
+    display: inline-block;
+    width: 12px;
+}
+
+
+.podstablo {
+    display: none;
+    margin-left: 40px;
+}
+
+    .podstablo p {
+        margin: 8px 0;
+    }

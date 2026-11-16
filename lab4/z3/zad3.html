@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="stil.zad3.css">
+    <title>Zadatak 3 – Evidencija troškova</title>
+ 
+</head>
+<body>
+    <h1>Evidencija troškova</h1>
+
+    <form id="forma" novalidate>
+        <input type="text" id="naziv" placeholder="Naziv troška">
+        <input type="text" id="iznos" placeholder="Iznos (KM)" inputmode="decimal">
+        <button type="submit">Dodaj</button>
+    </form>
+    <div id="greska" role="alert"></div>
+
+    <table id="tabela">
+        <thead>
+            <tr><th>Naziv</th><th class="iznos">Iznos (KM)</th></tr>
+        </thead>
+        <tbody id="tijelo">
+            <tr data-iznos="12.50"><td>Prijevoz</td><td class="iznos">12.50</td></tr>
+            <tr data-iznos="8.00"><td>Doručak</td><td class="iznos">8.00</td></tr>
+            <tr data-iznos="25.90"><td>Knjige</td><td class="iznos">25.90</td></tr>
+        </tbody>
+        <tfoot>
+            <tr><td id="zbirNaziv"></td><td class="iznos" id="zbirIznos"></td></tr>
+        </tfoot>
+    </table>
+
+    <script>src = "Script3.js"</script>
+</body>
+</html>

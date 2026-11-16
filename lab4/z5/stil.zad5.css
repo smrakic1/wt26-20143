@@ -1,0 +1,24 @@
+﻿body {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+    margin: 20px;
+}
+
+#forma {
+    width: 140px;
+    margin-left: 40px;
+}
+
+    #forma label {
+        display: block;
+        margin-top: 8px;
+    }
+
+    #forma input[type="text"] {
+        display: block;
+        width: 134px;
+    }
+
+#dugme {
+    margin-top: 4px;
+}
