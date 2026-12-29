@@ -1,0 +1,25 @@
+doctype html
+html(lang="bs")
+  head
+    meta(charset="UTF-8")
+    title Prijedlog aktivnosti
+  body
+    h1 Prijedlog aktivnosti
+    form#forma
+      p
+        label Naslov:&nbsp;
+          input#naslov(type="text")
+      p
+        label Kratki opis:&nbsp;
+          textarea#opis(rows="4", cols="40")
+      p
+        label Kategorija:&nbsp;
+          select#kategorija
+            option(value="") -- izaberite --
+            each k in kategorije
+              option(value=k)= k
+      button#sacuvaj(type="button") Sačuvaj
+      |  
+      button#obrisi(type="button") Obriši nacrt
+    p#poruka
+    script(src="/script.js")

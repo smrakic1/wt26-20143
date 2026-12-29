@@ -1,0 +1,18 @@
+nav a {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid #555;
+  border-bottom: none;
+  background: #ddd;
+  color: #000;
+  text-decoration: none;
+}
+nav a.aktivna {
+  background: #fff;
+  font-weight: bold;
+}
+#sadrzaj {
+  border: 1px solid #555;
+  padding: 16px;
+  min-height: 200px;
+}
