@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8">
+  <title>Prijave (početna verzija)</title>
+  <style>.skriveno { display: none; }</style>
+</head>
+<body>
+  <h1>Prijave</h1>
+  <ul id="lista"></ul>
+  <script>
+    const ajax = new XMLHttpRequest();
+    ajax.onload = function () {
+      JSON.parse(ajax.responseText).forEach(function (p) {
+        const stavka = document.createElement('li');
+        stavka.textContent = p.id + ': ' + p.naziv;
+        const skriveno = document.createElement('span');
+        skriveno.className = 'skriveno';
+        skriveno.textContent = ' ' + p.kontakt + ' ' + p.internaNapomena;
+        stavka.appendChild(skriveno);
+        document.getElementById('lista').appendChild(stavka);
+      });
+    };
+    ajax.open('GET', '/prijave', true);
+    ajax.send();
+  </script>
+</body>
+</html>
